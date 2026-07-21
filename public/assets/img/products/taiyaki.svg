@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 328">
+  <defs>
+    <radialGradient id="fish" cx="35%" cy="30%" r="95%">
+      <stop offset="0%" stop-color="#f0c87e"/>
+      <stop offset="70%" stop-color="#dda453"/>
+      <stop offset="100%" stop-color="#bf8336"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="200" cy="300" rx="150" ry="24" fill="#241204" opacity="0.3"/>
+  <path d="M312 200 C346 168 362 156 378 138 C370 178 370 222 378 262 C360 244 344 232 312 200 Z" fill="url(#fish)"/>
+  <path d="M56 198 C66 128 156 92 232 108 C298 122 328 164 326 200 C328 236 298 278 232 292 C156 308 66 268 56 198 Z" fill="url(#fish)"/>
+  <circle cx="128" cy="164" r="11" fill="#5d3a14"/>
+  <path d="M84 214 C96 226 116 230 130 226" fill="none" stroke="#5d3a14" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+  <g fill="none" stroke="#a5732c" stroke-width="6" stroke-linecap="round" opacity="0.65">
+    <path d="M180 140 C196 156 196 176 180 192"/>
+    <path d="M224 136 C240 154 240 178 224 196"/>
+    <path d="M268 142 C282 158 282 178 268 194"/>
+    <path d="M180 212 C196 228 196 248 180 264"/>
+    <path d="M224 208 C240 226 240 250 224 268"/>
+    <path d="M268 210 C282 226 282 246 268 262"/>
+  </g>
+  <ellipse cx="150" cy="128" rx="34" ry="14" fill="#ffffff" opacity="0.35"/>
+</svg>

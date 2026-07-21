@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 338">
+  <defs>
+    <radialGradient id="pancake" cx="40%" cy="25%" r="95%">
+      <stop offset="0%" stop-color="#eebb70"/>
+      <stop offset="70%" stop-color="#d99c4e"/>
+      <stop offset="100%" stop-color="#b97c33"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="200" cy="310" rx="150" ry="24" fill="#241204" opacity="0.3"/>
+  <ellipse cx="200" cy="262" rx="128" ry="46" fill="url(#pancake)"/>
+  <ellipse cx="200" cy="232" rx="112" ry="36" fill="#6b4030"/>
+  <g fill="#4d2b1e">
+    <circle cx="140" cy="242" r="7"/><circle cx="200" cy="252" r="7"/><circle cx="258" cy="240" r="7"/>
+  </g>
+  <ellipse cx="200" cy="192" rx="128" ry="52" fill="url(#pancake)"/>
+  <ellipse cx="158" cy="164" rx="48" ry="18" fill="#ffffff" opacity="0.35"/>
+  <path d="M116 220 C160 238 240 238 284 220" fill="none" stroke="#a5732c" stroke-width="5" opacity="0.5"/>
+</svg>

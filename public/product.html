@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>azasweets</title>
+  <link rel="icon" href="assets/img/icons/favicon.svg">
+  <link rel="stylesheet" href="assets/css/wood.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script src="assets/js/api.js" defer></script>
+  <script src="assets/js/basket.js" defer></script>
+  <script src="assets/js/header.js" defer></script>
+  <script src="assets/js/product.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="site-header" data-active="home"></header>
+    <main>
+      <section class="wood-panel product-layout" id="productLayout">
+        <div class="product-gallery">
+          <div class="thumb-row" id="thumbRow"></div>
+          <div class="main-view wood-slot">
+            <img id="mainImage" alt="">
+          </div>
+        </div>
+        <div class="product-info">
+          <h1 id="productName"></h1>
+          <p class="product-subtitle" id="productCategory"></p>
+          <p class="product-description" id="productDescription"></p>
+          <p class="product-stock" id="productStock"></p>
+          <div class="purchase-row">
+            <button class="add-basket-btn plaque" id="addBasketButton" type="button"></button>
+            <div class="qty-box wood-slot">
+              <button class="qty-btn" type="button" data-delta="-1">−</button>
+              <span id="qtyValue">1</span>
+              <button class="qty-btn" type="button" data-delta="1">+</button>
+            </div>
+            <button class="fav-btn wood-slot" id="favButton" type="button">♡</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

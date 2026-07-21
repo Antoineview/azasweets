@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 352">
+  <defs>
+    <radialGradient id="pink" cx="38%" cy="32%" r="85%">
+      <stop offset="0%" stop-color="#ffd3e0"/>
+      <stop offset="100%" stop-color="#ef93b0"/>
+    </radialGradient>
+    <radialGradient id="cream" cx="38%" cy="32%" r="85%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e8dfc8"/>
+    </radialGradient>
+    <radialGradient id="green" cx="38%" cy="32%" r="85%">
+      <stop offset="0%" stop-color="#c6dda4"/>
+      <stop offset="100%" stop-color="#7ba050"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="200" cy="330" rx="90" ry="18" fill="#241204" opacity="0.3"/>
+  <rect x="195" y="52" width="10" height="296" rx="5" fill="#cfa267"/>
+  <circle cx="200" cy="118" r="54" fill="url(#pink)"/>
+  <circle cx="200" cy="208" r="54" fill="url(#cream)"/>
+  <circle cx="200" cy="298" r="54" fill="url(#green)"/>
+  <ellipse cx="180" cy="98" rx="18" ry="11" fill="#ffffff" opacity="0.6"/>
+  <ellipse cx="180" cy="188" rx="18" ry="11" fill="#ffffff" opacity="0.7"/>
+  <ellipse cx="180" cy="278" rx="18" ry="11" fill="#ffffff" opacity="0.5"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 342">
+  <defs>
+    <radialGradient id="drop1" cx="35%" cy="30%" r="90%">
+      <stop offset="0%" stop-color="#d8f1fb"/>
+      <stop offset="100%" stop-color="#6fb9dd"/>
+    </radialGradient>
+    <radialGradient id="drop2" cx="35%" cy="30%" r="90%">
+      <stop offset="0%" stop-color="#e8f8ff"/>
+      <stop offset="100%" stop-color="#9fd8ef"/>
+    </radialGradient>
+    <radialGradient id="drop3" cx="35%" cy="30%" r="90%">
+      <stop offset="0%" stop-color="#d2f5ee"/>
+      <stop offset="100%" stop-color="#63c4b2"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="200" cy="316" rx="150" ry="22" fill="#241204" opacity="0.3"/>
+  <circle cx="140" cy="170" r="58" fill="url(#drop1)"/>
+  <circle cx="262" cy="150" r="44" fill="url(#drop2)"/>
+  <circle cx="216" cy="264" r="62" fill="url(#drop3)"/>
+  <circle cx="310" cy="252" r="38" fill="url(#drop1)"/>
+  <circle cx="104" cy="272" r="36" fill="url(#drop2)"/>
+  <g stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.85">
+    <path d="M124 146 L124 122 M112 134 L136 134"/>
+    <path d="M252 136 L252 120 M244 128 L260 128"/>
+    <path d="M198 244 L198 224 M188 234 L208 234"/>
+  </g>
+  <ellipse cx="120" cy="148" rx="16" ry="10" fill="#ffffff" opacity="0.6"/>
+  <ellipse cx="196" cy="240" rx="18" ry="11" fill="#ffffff" opacity="0.6"/>
+</svg>

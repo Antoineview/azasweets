@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Basket — azasweets</title>
+  <link rel="icon" href="assets/img/icons/favicon.svg">
+  <link rel="stylesheet" href="assets/css/wood.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script src="assets/js/api.js" defer></script>
+  <script src="assets/js/basket.js" defer></script>
+  <script src="assets/js/header.js" defer></script>
+  <script src="assets/js/basket-page.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="site-header" data-active="basket"></header>
+    <main>
+      <section class="wood-panel basket-area">
+        <div class="basket-top">
+          <div class="basket-frame">
+            <img class="basket-shell" src="assets/img/basket-top.svg" alt="">
+            <div class="basket-items" id="basketItems"></div>
+            <p class="empty-note plaque hidden" id="emptyNote">Your basket is empty. The shelves are full though.</p>
+          </div>
+        </div>
+        <div class="basket-bar">
+          <span class="plaque" id="basketTotal"></span>
+          <button class="btn-blue" id="payButton" type="button">Pay →</button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div class="overlay hidden" id="itemOverlay">
+    <div class="wood-panel dialog" id="itemDialog"></div>
+  </div>
+  <div class="overlay hidden" id="checkoutOverlay">
+    <div class="wood-panel dialog">
+      <span class="plaque section-title">Shipping</span>
+      <label class="field-label" for="shippingAddress">Where should the seal swim to?</label>
+      <input class="field-input" id="shippingAddress" type="text" autocomplete="street-address">
+      <div class="dialog-actions">
+        <button class="plaque" id="cancelCheckout" type="button">Cancel</button>
+        <button class="btn-blue" id="confirmCheckout" type="button">Pay →</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

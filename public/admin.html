@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard — azasweets</title>
+  <link rel="icon" href="assets/img/icons/favicon.svg">
+  <link rel="stylesheet" href="assets/css/wood.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script src="assets/js/api.js" defer></script>
+  <script src="assets/js/basket.js" defer></script>
+  <script src="assets/js/header.js" defer></script>
+  <script src="assets/js/admin.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="site-header" data-active="admin"></header>
+    <main>
+      <section class="wood-panel admin-area">
+        <span class="plaque section-title">Add a product</span>
+        <form class="admin-form" id="productForm">
+          <div class="admin-field">
+            <label class="field-label" for="productNameInput">Name</label>
+            <input class="field-input" id="productNameInput" name="name" type="text" required>
+          </div>
+          <div class="admin-field">
+            <label class="field-label" for="productCategoryInput">Category</label>
+            <input class="field-input" id="productCategoryInput" name="category" type="text" required>
+          </div>
+          <div class="admin-field">
+            <label class="field-label" for="productPriceInput">Price (¥)</label>
+            <input class="field-input" id="productPriceInput" name="price" type="number" min="0" required>
+          </div>
+          <div class="admin-field">
+            <label class="field-label" for="productStockInput">Stock</label>
+            <input class="field-input" id="productStockInput" name="stock" type="number" min="0" required>
+          </div>
+          <div class="admin-field admin-field-full">
+            <label class="field-label" for="productDescriptionInput">Description</label>
+            <textarea class="field-input" id="productDescriptionInput" name="description" rows="3" required></textarea>
+          </div>
+          <div class="admin-field admin-field-full">
+            <label class="field-label" for="productImageInput">Image</label>
+            <input class="field-input" id="productImageInput" name="image" type="file" accept=".png,.jpg,.jpeg,.gif,.webp,.svg" required>
+          </div>
+          <div class="admin-field-full admin-submit">
+            <button class="btn-blue" type="submit">Add to the shelves →</button>
+          </div>
+        </form>
+      </section>
+      <section class="wood-panel admin-area">
+        <span class="plaque section-title">Orders</span>
+        <div class="admin-orders" id="adminOrders"></div>
+      </section>
+      <section class="wood-panel admin-area">
+        <span class="plaque section-title">Seals</span>
+        <div class="seal-list" id="sealList"></div>
+        <form class="seal-form" id="sealForm">
+          <input class="field-input" id="sealNameInput" type="text" placeholder="New seal name">
+          <button class="plaque" type="submit">Recruit a seal</button>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

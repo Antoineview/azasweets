@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 344">
+  <defs>
+    <polygon id="star" points="40,0 20.3,8.4 28.3,28.3 8.4,20.3 0,40 -8.4,20.3 -28.3,28.3 -20.3,8.4 -40,0 -20.3,-8.4 -28.3,-28.3 -8.4,-20.3 0,-40 8.4,-20.3 28.3,-28.3 20.3,-8.4"/>
+  </defs>
+  <ellipse cx="200" cy="318" rx="150" ry="22" fill="#241204" opacity="0.3"/>
+  <use href="#star" transform="translate(128 148) scale(1.1)" fill="#f2a7c3"/>
+  <use href="#star" transform="translate(252 128) scale(0.9) rotate(20)" fill="#a7d8f2"/>
+  <use href="#star" transform="translate(196 232) scale(1.25) rotate(-12)" fill="#f7e08a"/>
+  <use href="#star" transform="translate(300 236) scale(0.85) rotate(32)" fill="#b5e6a3"/>
+  <use href="#star" transform="translate(108 262) scale(0.8) rotate(-24)" fill="#d9b3f2"/>
+  <use href="#star" transform="translate(268 314) scale(0.7) rotate(12)" fill="#f6bc9a"/>
+  <use href="#star" transform="translate(148 328) scale(0.65) rotate(40)" fill="#a7d8f2"/>
+  <g fill="#ffffff" opacity="0.7">
+    <circle cx="116" cy="136" r="6"/><circle cx="242" cy="118" r="5"/><circle cx="184" cy="218" r="6"/>
+    <circle cx="292" cy="226" r="5"/><circle cx="100" cy="252" r="4"/>
+  </g>
+</svg>
