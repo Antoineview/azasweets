@@ -11,6 +11,15 @@ function resetCurrentCustomer() {
   customerPromise = null;
 }
 
+function refreshThemeToggle() {
+  const theme = siteTheme();
+  document.querySelectorAll('[data-theme-option]').forEach(button => {
+    const active = button.dataset.themeOption === theme;
+    button.classList.toggle('active', active);
+    button.setAttribute('aria-pressed', active);
+  });
+}
+
 function buildHeader() {
   const header = document.querySelector('.site-header');
   if (!header) {
@@ -19,7 +28,13 @@ function buildHeader() {
   const active = header.dataset.active || '';
   const accountPages = ['signin', 'signup', 'favorites', 'orders', 'admin'];
   header.innerHTML = `
-    <a class="logo-bar" href="index.html"><span>azasweets</span></a>
+    <div class="logo-bar">
+      <a class="logo-link" href="index.html"><span>azasweets</span></a>
+      <div class="mode-toggle" role="group" aria-label="Shop style">
+        <button class="mode-option" type="button" data-theme-option="wood">Wood</button>
+        <button class="mode-option mode-option-kallax" type="button" data-theme-option="kallax">KALLAX</button>
+      </div>
+    </div>
     <div class="header-slot${active === 'basket' ? ' active' : ''}">
       <a class="icon-button" href="basket.html" aria-label="Basket">
         <img src="assets/img/icons/basket.svg" alt="">
@@ -32,6 +47,11 @@ function buildHeader() {
       </button>
       <nav class="account-menu wood-panel hidden"></nav>
     </div>`;
+  header.querySelectorAll('[data-theme-option]').forEach(button => {
+    button.addEventListener('click', () => setSiteTheme(button.dataset.themeOption));
+  });
+  refreshThemeToggle();
+  window.addEventListener('azasweets-theme', refreshThemeToggle);
   const accountButton = header.querySelector('.account-slot .icon-button');
   const menu = header.querySelector('.account-menu');
   accountButton.addEventListener('click', async event => {

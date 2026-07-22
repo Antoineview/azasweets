@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560">
+  <defs>
+    <linearGradient id="bagInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#003a6e"/>
+      <stop offset="30%" stop-color="#004a8c"/>
+      <stop offset="100%" stop-color="#00549b"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="440" cy="302" rx="404" ry="246" fill="#1d0f04" opacity="0.25"/>
+  <ellipse cx="52" cy="280" rx="34" ry="60" fill="none" stroke="#e3c300" stroke-width="20"/>
+  <ellipse cx="52" cy="280" rx="34" ry="60" fill="none" stroke="#ffdb00" stroke-width="10"/>
+  <ellipse cx="828" cy="280" rx="34" ry="60" fill="none" stroke="#e3c300" stroke-width="20"/>
+  <ellipse cx="828" cy="280" rx="34" ry="60" fill="none" stroke="#ffdb00" stroke-width="10"/>
+  <rect x="28" y="40" width="824" height="480" rx="104" fill="#0058a3"/>
+  <rect x="36" y="48" width="808" height="464" rx="96" fill="none" stroke="#2f7fd0" stroke-width="3" opacity="0.55"/>
+  <rect x="86" y="96" width="708" height="368" rx="76" fill="url(#bagInner)"/>
+  <rect x="86" y="96" width="708" height="368" rx="76" fill="none" stroke="#00325e" stroke-width="6" opacity="0.7"/>
+  <g fill="none" stroke="#2a76c2" stroke-width="5" stroke-linecap="round" opacity="0.35">
+    <path d="M150 170 C220 200 300 190 360 210"/>
+    <path d="M520 380 C600 360 660 380 730 350"/>
+    <path d="M180 340 C240 320 280 340 330 330"/>
+    <path d="M560 160 C620 180 680 170 720 190"/>
+  </g>
+  <rect x="742" y="424" width="48" height="32" rx="4" fill="#ffffff" opacity="0.95"/>
+</svg>

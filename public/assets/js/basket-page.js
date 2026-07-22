@@ -53,7 +53,7 @@ function refreshItemDialog(productId) {
   dialog.innerHTML = `
     <div class="item-dialog-row">
       <img src="${escapeHtml(product.image)}" alt="">
-      <span class="plaque section-title">${escapeHtml(product.name)}</span>
+      <h2 class="plaque section-title">${escapeHtml(product.name)}</h2>
     </div>
     <p class="order-line">${formatPrice(product.price)} each — ${formatPrice(product.price * entry.quantity)} in the basket</p>
     <div class="item-dialog-qty">
@@ -95,7 +95,8 @@ function openItemDialog(productId) {
 function showConfirmation(orderId) {
   const area = document.querySelector('.basket-area');
   area.innerHTML = `<div class="order-confirmation">
-    <p class="plaque section-title">Thank you!</p>
+    <img class="confirmation-seal" src="assets/img/icons/seal.svg" alt="">
+    <h2 class="plaque section-title">Thank you!</h2>
     <p class="confirmation-text">Order nº${orderId} is being prepared. A seal will be on its way shortly.</p>
     <a class="btn-blue" href="orders.html">See my orders →</a>
   </div>`;
@@ -136,9 +137,18 @@ async function confirmCheckout() {
   }
 }
 
+function refreshBasketShell() {
+  const shell = document.querySelector('.basket-shell');
+  if (shell) {
+    shell.src = siteTheme() === 'kallax' ? 'assets/img/frakta-top.svg' : 'assets/img/basket-top.svg';
+  }
+}
+
 async function loadBasketPage() {
   const { products } = await apiRequest('products.php');
   productIndex = new Map(products.map(product => [Number(product.id), { ...product, price: Number(product.price) }]));
+  refreshBasketShell();
+  window.addEventListener('azasweets-theme', refreshBasketShell);
   renderBasket();
   document.getElementById('basketItems').addEventListener('click', event => {
     const item = event.target.closest('[data-item]');

@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dashboard — azasweets</title>
   <link rel="icon" href="assets/img/icons/favicon.svg">
+  <script>document.documentElement.dataset.theme=localStorage.getItem('azasweets_theme')==='kallax'?'kallax':'wood'</script>
   <link rel="stylesheet" href="assets/css/wood.css">
   <link rel="stylesheet" href="assets/css/pages.css">
   <script src="assets/js/api.js" defer></script>
@@ -16,8 +17,9 @@
   <div class="page">
     <header class="site-header" data-active="admin"></header>
     <main>
+      <h1 class="sr-only">Keeper dashboard</h1>
       <section class="wood-panel admin-area">
-        <span class="plaque section-title">Add a product</span>
+        <h2 class="plaque section-title">Add a product</h2>
         <form class="admin-form" id="productForm">
           <div class="admin-field">
             <label class="field-label" for="productNameInput">Name</label>
@@ -49,11 +51,11 @@
         </form>
       </section>
       <section class="wood-panel admin-area">
-        <span class="plaque section-title">Orders</span>
+        <h2 class="plaque section-title">Orders</h2>
         <div class="admin-orders" id="adminOrders"></div>
       </section>
       <section class="wood-panel admin-area">
-        <span class="plaque section-title">Seals</span>
+        <h2 class="plaque section-title">Seals</h2>
         <div class="seal-list" id="sealList"></div>
         <form class="seal-form" id="sealForm">
           <input class="field-input" id="sealNameInput" type="text" placeholder="New seal name">

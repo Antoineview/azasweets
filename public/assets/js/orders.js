@@ -34,7 +34,7 @@ function openOrderDialog(order) {
     ? `<p class="order-line">Delivered by ${escapeHtml(order.seal_name)} the seal</p>`
     : '<p class="order-line">Waiting for a seal to be assigned</p>';
   dialog.innerHTML = `
-    <span class="plaque section-title">Order nº${order.id}</span>
+    <h2 class="plaque section-title">Order nº${order.id}</h2>
     <ul class="order-items">${itemsHtml}</ul>
     <p class="order-line">Total : ${formatPrice(order.total)}</p>
     <p class="order-line">Ships to ${escapeHtml(order.shipping_address)}</p>

@@ -1,3 +1,21 @@
+const THEME_KEY = 'azasweets_theme';
+
+function siteTheme() {
+  return localStorage.getItem(THEME_KEY) === 'kallax' ? 'kallax' : 'wood';
+}
+
+function applySiteTheme() {
+  document.documentElement.dataset.theme = siteTheme();
+}
+
+function setSiteTheme(theme) {
+  localStorage.setItem(THEME_KEY, theme);
+  applySiteTheme();
+  window.dispatchEvent(new CustomEvent('azasweets-theme'));
+}
+
+applySiteTheme();
+
 async function apiRequest(path, options = {}) {
   const settings = { method: options.method || 'GET' };
   if (options.body instanceof FormData) {

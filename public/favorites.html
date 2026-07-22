@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>My Favorites — azasweets</title>
   <link rel="icon" href="assets/img/icons/favicon.svg">
+  <script>document.documentElement.dataset.theme=localStorage.getItem('azasweets_theme')==='kallax'?'kallax':'wood'</script>
   <link rel="stylesheet" href="assets/css/wood.css">
   <link rel="stylesheet" href="assets/css/pages.css">
   <script src="assets/js/api.js" defer></script>
@@ -17,7 +18,7 @@
     <header class="site-header" data-active="favorites"></header>
     <main>
       <section class="wood-panel basket-area">
-        <div><span class="plaque section-title">My Favorites</span></div>
+        <div><h1 class="plaque section-title">My Favorites</h1></div>
         <div class="basket-grid favorites-grid" id="favoritesGrid"></div>
         <div class="basket-bar">
           <button class="plaque" id="editFavorites" type="button">edit favorites</button>

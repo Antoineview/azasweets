@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sign in — azasweets</title>
   <link rel="icon" href="assets/img/icons/favicon.svg">
+  <script>document.documentElement.dataset.theme=localStorage.getItem('azasweets_theme')==='kallax'?'kallax':'wood'</script>
   <link rel="stylesheet" href="assets/css/wood.css">
   <link rel="stylesheet" href="assets/css/pages.css">
   <script src="assets/js/api.js" defer></script>
@@ -17,7 +18,7 @@
     <header class="site-header" data-active="signin"></header>
     <main>
       <section class="wood-panel auth-area">
-        <span class="plaque section-title">Sign In</span>
+        <h1 class="plaque section-title">Sign In</h1>
         <form class="auth-form" id="authForm" data-mode="login">
           <label class="field-label" for="username">Name</label>
           <input class="field-input" id="username" type="text" autocomplete="username" required>
