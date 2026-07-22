@@ -693,6 +693,21 @@ button.plaque:active {
   box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.08), 0 0 0 3px rgba(0, 88, 163, 0.35);
 }
 
+[data-theme="kallax"] a.plaque:hover,
+[data-theme="kallax"] button.plaque:hover {
+  filter: brightness(0.965);
+}
+
+[data-theme="kallax"] .icon-button:hover {
+  filter: brightness(0.97);
+}
+
+[data-theme="kallax"] .toast {
+  background-color: #1f1f1f;
+  color: #ffffff;
+  border-color: #1f1f1f;
+}
+
 @media (max-width: 980px) {
   .plaque {
     font-size: 21px;

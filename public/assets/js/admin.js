@@ -43,7 +43,7 @@ function renderAdminOrders() {
 
 function renderSeals() {
   const list = document.getElementById('sealList');
-  list.innerHTML = adminSeals.map(seal => `<span class="plaque seal-chip${seal.current_delivery_id === null ? '' : ' busy'}">${escapeHtml(sealStatusLabel(seal))}</span>`).join('');
+  list.innerHTML = adminSeals.map(seal => `<span class="plaque seal-chip${seal.current_delivery_id === null ? '' : ' busy'}">${seal.image ? `<img class="seal-avatar" src="${escapeHtml(seal.image)}" alt="">` : ''}${escapeHtml(sealStatusLabel(seal))}</span>`).join('');
 }
 
 async function refreshAdminData() {

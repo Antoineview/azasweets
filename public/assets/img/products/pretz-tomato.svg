@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340">
+  <ellipse cx="200" cy="318" rx="130" ry="18" fill="#241204" opacity="0.3"/>
+  <g transform="rotate(-14 140 200)">
+    <rect x="131" y="70" width="18" height="250" rx="9" fill="#e8c68f"/>
+    <rect x="131" y="70" width="18" height="160" rx="9" fill="#d94f35"/>
+    <rect x="135" y="84" width="5" height="120" rx="2.5" fill="#ffffff" opacity="0.35"/>
+  </g>
+  <g transform="rotate(-5 175 200)">
+    <rect x="166" y="70" width="18" height="250" rx="9" fill="#e8c68f"/>
+    <rect x="166" y="70" width="18" height="160" rx="9" fill="#d94f35"/>
+    <rect x="170" y="84" width="5" height="120" rx="2.5" fill="#ffffff" opacity="0.35"/>
+  </g>
+  <g transform="rotate(4 210 200)">
+    <rect x="201" y="70" width="18" height="250" rx="9" fill="#e8c68f"/>
+    <rect x="201" y="70" width="18" height="160" rx="9" fill="#d94f35"/>
+    <rect x="205" y="84" width="5" height="120" rx="2.5" fill="#ffffff" opacity="0.35"/>
+  </g>
+  <g transform="rotate(13 245 200)">
+    <rect x="236" y="70" width="18" height="250" rx="9" fill="#e8c68f"/>
+    <rect x="236" y="70" width="18" height="160" rx="9" fill="#d94f35"/>
+    <rect x="240" y="84" width="5" height="120" rx="2.5" fill="#ffffff" opacity="0.35"/>
+  </g>
+</svg>

@@ -53,6 +53,7 @@ CREATE TABLE orders (
 CREATE TABLE seals (
   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
   name VARCHAR(60) NOT NULL,
+  image VARCHAR(255) NULL,
   current_delivery_id INT UNSIGNED NULL,
   FOREIGN KEY (current_delivery_id) REFERENCES orders(id)
 );

@@ -137,18 +137,9 @@ async function confirmCheckout() {
   }
 }
 
-function refreshBasketShell() {
-  const shell = document.querySelector('.basket-shell');
-  if (shell) {
-    shell.src = siteTheme() === 'kallax' ? 'assets/img/frakta-top.svg' : 'assets/img/basket-top.svg';
-  }
-}
-
 async function loadBasketPage() {
   const { products } = await apiRequest('products.php');
   productIndex = new Map(products.map(product => [Number(product.id), { ...product, price: Number(product.price) }]));
-  refreshBasketShell();
-  window.addEventListener('azasweets-theme', refreshBasketShell);
   renderBasket();
   document.getElementById('basketItems').addEventListener('click', event => {
     const item = event.target.closest('[data-item]');

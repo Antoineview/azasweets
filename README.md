@@ -22,11 +22,14 @@ Then open http://127.0.0.1:8000
 
 Database credentials live in `src/config.php` (defaults: `root`, empty password).
 
-## Seeded accounts
+## Seeded data
+
+The seed loads the full product catalogue (43 Japanese snacks across Chocolate, Traditional Sweets, Snacks, Drinks and Instant Noodles) and 50 historical transactions with their customers, all imported from the project CSV data set, plus seventeen seal couriers — each with a name and a real photo used across the admin roster, order details and the add-to-basket delivery animation.
 
 | Username | Password | Role |
 |---|---|---|
 | admin | azarashi | admin |
 | goma | gomagoma | customer |
+| emi.ito, taro.yamada, … (49 imported customers) | sweets123 | customer |
 
-The `goma` account comes with two orders so the My Orders page has something to show; `admin` unlocks the dashboard at `/admin.html` for adding products, managing orders and sending seals out on deliveries.
+Imported customers use their e-mail local part as username and share the `sweets123` password; each owns their historical delivered order. The `goma` account carries two live demo orders (one delivered, one currently shipped with a seal assigned) so the My Orders page and the admin flows have something actionable; `admin` unlocks the dashboard at `/admin.html` for adding products, managing orders and sending seals out on deliveries.

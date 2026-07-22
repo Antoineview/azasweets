@@ -10,6 +10,7 @@ function renderFavorites() {
     <div class="basket-card wood-slot">
       <button class="remove-btn" type="button" data-remove="${product.id}">×</button>
       <a href="product.html?id=${product.id}"><img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.name)}"></a>
+      <button class="quick-add" type="button" data-add="${product.id}" data-stock="${product.stock}" aria-label="Add ${escapeHtml(product.name)} to basket">+</button>
       <span class="card-name">${escapeHtml(product.name)}</span>
       <span class="card-price">${formatPrice(product.price)}</span>
     </div>`).join('');

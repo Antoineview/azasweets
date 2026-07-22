@@ -7,7 +7,7 @@ require_admin();
 $method = $_SERVER['REQUEST_METHOD'];
 
 if ($method === 'GET') {
-    $stmt = db()->query('SELECT o.id, o.transaction_id, o.seal_id, o.shipping_address, o.shipped, o.shipping_date, o.arrived, o.arriving_date, t.transaction_date, c.username, s.name AS seal_name FROM orders o JOIN transactions t ON t.id = o.transaction_id JOIN customers c ON c.id = t.customer_id LEFT JOIN seals s ON s.id = o.seal_id ORDER BY o.id DESC');
+    $stmt = db()->query('SELECT o.id, o.transaction_id, o.seal_id, o.shipping_address, o.shipped, o.shipping_date, o.arrived, o.arriving_date, t.transaction_date, c.username, s.name AS seal_name, s.image AS seal_image FROM orders o JOIN transactions t ON t.id = o.transaction_id JOIN customers c ON c.id = t.customer_id LEFT JOIN seals s ON s.id = o.seal_id ORDER BY o.id DESC');
     json_response(['orders' => attach_order_details($stmt->fetchAll())]);
 }
 

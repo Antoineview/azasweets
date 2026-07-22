@@ -31,7 +31,7 @@ function openOrderDialog(order) {
       <span>${formatPrice(item.price * item.quantity)}</span>
     </li>`).join('');
   const sealLine = order.seal_name
-    ? `<p class="order-line">Delivered by ${escapeHtml(order.seal_name)} the seal</p>`
+    ? `<p class="order-line order-seal-line">${order.seal_image ? `<img class="seal-avatar" src="${escapeHtml(order.seal_image)}" alt="">` : ''}Delivered by ${escapeHtml(order.seal_name)} the seal</p>`
     : '<p class="order-line">Waiting for a seal to be assigned</p>';
   dialog.innerHTML = `
     <h2 class="plaque section-title">Order nº${order.id}</h2>
